@@ -1,0 +1,133 @@
+/* Reset */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Segoe UI', sans-serif;
+  line-height: 1.6;
+  background: linear-gradient(40deg, #7540ae, #4a0cbd, #6b686f, #4a0cbd, #7540ae);  color: #333;
+  animation: gradientShift 15s ease infinite;
+}
+/* Header */
+header{
+    background-color: #111;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem 2rem;
+    align-items: center;
+
+}
+header .logo{
+    font-size: 1.5 rem;
+    font-weight: bold;
+}
+nav a{
+    color: wheat;
+    margin-left: 1rem;
+    text-decoration: none;
+}
+nav a:hover{
+    text-decoration: underline;
+}
+/* hero */
+.hero{
+   background: url('https://images.unsplash.com/photo-1558611848-73f7eb4001e4') no-repeat center center/cover;
+  height: 400px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center; 
+}
+.hero h1 {
+  font-size: 3rem;
+  color: black;
+}
+
+.hero p {
+  margin: 1rem 0;
+  color: black;
+}
+
+.btn {
+  background-color: #e91e63;
+  padding: 0.75rem 1.5rem;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.btn:hover {
+  background-color: #c2185b;
+}
+
+/* About */
+.about, .services, .contact {
+  padding: 2rem;
+  background-color: white;
+  margin: 1rem;
+  border-radius: 8px;
+}
+
+/* Services */
+.service-list {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 1rem;
+}
+
+.service {
+  background-color:grey;
+  padding: 1rem;
+  border-radius: 5px;
+  flex: 1;
+  margin: 0 0.5rem;
+  text-align: center;
+  color: white;
+}
+
+/* Contact */
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+form input, form textarea {
+  margin-bottom: 1rem;
+  padding: 0.5rem;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+form button {
+  padding: 0.75rem;
+  background-color:grey;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+
+form button:hover {
+  background-color: #333;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: #111;
+  color: white;
+}
+@keyframes gradientShift {
+
+    0% { background-position: 0% 50%; }
+
+    50% { background-position: 100% 50%; }
+
+    100% { background-position: 0% 50%; }
+
+}
